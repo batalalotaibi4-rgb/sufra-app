@@ -63,6 +63,11 @@ st.markdown("""
 [data-testid="stChatMessage"]{background:transparent;direction:rtl;}
 [data-testid="stChatInput"]{border:1px solid var(--brass) !important;border-radius:16px !important;}
 .side-brand{font-family:'Reem Kufi',sans-serif;color:var(--brass);font-size:1.9rem;margin:0;}
+/* العناوين داخل <p> تحتاج أولوية أعلى من خط النص العام */
+.stApp .brand,.stApp .tagline,.stApp .side-brand{font-family:'Reem Kufi',sans-serif !important;}
+.stApp .brand{font-size:clamp(3rem,8vw,5.2rem) !important;line-height:1.1 !important;}
+.stApp .tagline{font-size:clamp(1.15rem,2.6vw,1.6rem) !important;}
+.stApp .side-brand{font-size:1.9rem !important;}
 @media (prefers-reduced-motion: reduce){*{transition:none !important;}}
 </style>
 """, unsafe_allow_html=True)
