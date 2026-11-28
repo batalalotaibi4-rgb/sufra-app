@@ -68,6 +68,7 @@ st.markdown("""
 .stApp .brand{font-size:clamp(3rem,8vw,5.2rem) !important;line-height:1.1 !important;}
 .stApp .tagline{font-size:clamp(1.15rem,2.6vw,1.6rem) !important;}
 .stApp .side-brand{font-size:1.9rem !important;}
+.stApp .hero,.stApp .brand,.stApp .tagline,.stApp .lead{text-align:right !important;direction:rtl !important;}
 @media (prefers-reduced-motion: reduce){*{transition:none !important;}}
 </style>
 """, unsafe_allow_html=True)
