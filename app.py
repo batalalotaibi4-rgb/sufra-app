@@ -68,7 +68,7 @@ def render_items(items, msg_idx):
 
     points = pd.DataFrame([{"lat": i.get("lat"), "lon": i.get("lng")} for i in items]).dropna()
     if not points.empty:
-        st.map(points, size=40)
+        st.map(points, size=300)
 
 
 def render_chat():
