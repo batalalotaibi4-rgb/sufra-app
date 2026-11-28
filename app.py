@@ -71,6 +71,9 @@ st.markdown("""
 .stApp .hero,.stApp .brand,.stApp .tagline,.stApp .lead{text-align:right !important;direction:rtl !important;}
 .stApp [data-testid="stMarkdownContainer"] p{text-align:right !important;}
 .stApp [data-testid="stChatMessage"] *,.stApp .rcard,.stApp .rcard *{text-align:right !important;}
+/* الجوال: الاتجاه للمحتوى فقط، عشان الشريط الجانبي ينطوي صح */
+.stApp,[data-testid="stSidebar"]{direction:ltr !important;}
+.block-container,[data-testid="stSidebarContent"],[data-testid="stBottom"],[data-testid="stChatInput"]{direction:rtl;text-align:right;}
 .stApp .hero,.stApp .brand,.stApp .tagline,.stApp .lead{text-align:right !important;direction:rtl !important;}
 .stApp .hero,.stApp .brand,.stApp .tagline,.stApp .lead{text-align:right !important;direction:rtl !important;}
 @media (prefers-reduced-motion: reduce){*{transition:none !important;}}
