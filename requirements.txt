@@ -1,0 +1,15 @@
+# LangChain
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-groq>=0.2
+langchain-huggingface>=0.1
+# Embeddings + Vector Store
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+# الواجهة والبيانات
+streamlit>=1.38
+pandas>=2.0
+openpyxl>=3.1
+pydantic>=2.0
+python-dotenv>=1.0
+kagglehub>=0.3
