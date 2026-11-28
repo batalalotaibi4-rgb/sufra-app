@@ -88,11 +88,10 @@ def handle_question(system, question):
             result = system.recommend(question, st.session_state.session_id)
         st.session_state.chat.append({"role": "assistant", "content": result["answer"],
                                       "items": result["items"], "warning": result["warning"]})
-    except RestaurantAppError as exc:          # أخطاؤنا المعروفة لها رسالة عربية واضحة
-        st.session_state.chat.append({"role": "assistant", "content": exc.user_message})
-    except Exception:                           # أي خطأ غير متوقع ما يطيّح التطبيق
-        st.session_state.chat.append({"role": "assistant",
-                                      "content": "صار خطأ غير متوقع، جرّب مرة ثانية."})
+    except Exception as exc:
+        # أخطاؤنا لها رسالة عربية في user_message، وأي خطأ ثاني ياخذ رسالة عامة
+        message = getattr(exc, "user_message", None) or "صار خطأ غير متوقع، جرّب مرة ثانية."
+        st.session_state.chat.append({"role": "assistant", "content": message})
 
 
 def sidebar(system_ready):
